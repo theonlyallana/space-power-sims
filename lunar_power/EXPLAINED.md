@@ -1,6 +1,6 @@
 # Lunar night, explained
 
-Personal project using only public data. Not affiliated with or endorsed by my employer.
+Personal project using only public data.
 
 This note is for someone who can read Python and a conservation law, and who has not met this model before. It derives the November cell and the November night, then the December ageing layer. The short map is [README.md](README.md). Every digit the code uses is in [params.yaml](params.yaml) or in `common/constants.py`.
 
@@ -592,7 +592,7 @@ Not used as quoted results, because the digit was not re-read or has no public s
 
 ## December: the ageing layer
 
-Personal project using only public data. Not affiliated with or endorsed by my employer.
+Personal project using only public data.
 
 November asks whether a cell can take a charge in the cold, and what a lunar night costs in heater energy. December asks how the cell loses capacity once it is warm enough to cycle. It is the same model. The film thickness and the lithium it consumes are handed back to the November cell as a lower graphite inventory and a higher series resistance.
 

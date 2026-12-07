@@ -10,7 +10,7 @@ Ageing, when it is switched on, changes the lithium inventory and the film
 resistance the cold model uses. Switched off, the November numbers are the
 November numbers.
 
-Personal project using only public data. Not affiliated with or endorsed by my employer.
+Personal project using only public data.
 """
 
 from lunar_power.scenario import FUTURE_LAYERS, Layers, parse_layers, run_scenario

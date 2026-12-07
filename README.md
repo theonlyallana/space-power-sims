@@ -4,7 +4,7 @@
 
 Small, fully explained Python simulations of batteries and power systems for space. One repository, one licence, one set of tests. One model, added to a layer at a time. By April it is one lunar outpost power model. November is the cold electrochemistry and the night. December is ageing.
 
-Personal project using only public data. Not affiliated with or endorsed by my employer.
+Personal project using only public data.
 
 ## Model so far
 

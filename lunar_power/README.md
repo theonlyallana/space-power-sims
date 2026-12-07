@@ -1,6 +1,6 @@
 # Lunar power model
 
-Personal project using only public data. Not affiliated with or endorsed by my employer.
+Personal project using only public data.
 
 The long version, with the derivations, is [EXPLAINED.md](EXPLAINED.md). This page is the map of the package. The repository overview is the [root README](../README.md).
 
@@ -114,7 +114,7 @@ November's sources are listed in [EXPLAINED.md](EXPLAINED.md). December adds:
 
 ## Background
 
-Approach carried over from my MSc DustPy disc-evolution modelling: take the numbers from the papers, integrate a physical model, and plot the result rather than drawing it. In my day job I work on lithium-ion cells. Nothing from that work is in this package.
+Approach carried over from my MSc DustPy disc-evolution modelling: take the numbers from the papers, integrate a physical model, and plot the result rather than drawing it. I previously worked on battery cell industrialisation. Nothing from that work is in this package.
 
 ## Licence
 
