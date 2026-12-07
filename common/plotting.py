@@ -27,10 +27,7 @@ COLOURS = {
     "second": "#E69F00",
 }
 
-DISCLAIMER = (
-    "Personal project using only public data. "
-    "Not affiliated with or endorsed by my employer."
-)
+DISCLAIMER = "Personal project using only public data."
 
 
 def apply_style() -> None:

@@ -2,7 +2,7 @@
 
 The months share three things: physical constants, a reader for ``params.yaml``,
 and a plotting style. Electrochemistry for a particular month stays in that
-month's folder. Nothing in here is specific to an employer or a programme.
+month's folder. Nothing in here is specific to one programme.
 """
 
 from common.constants import BOLTZMANN, FARADAY, GAS, STEFAN_BOLTZMANN
