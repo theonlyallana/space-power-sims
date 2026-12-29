@@ -110,7 +110,7 @@ November's sources are listed in [EXPLAINED.md](EXPLAINED.md). December adds:
 - Ratnakumar et al., J. Electrochem. Soc. 151 (2004) A652, [10.1149/1.1666128](https://doi.org/10.1149/1.1666128). Radiation context. Not a fade law.
 - NASA, Opportunity end of mission, [release](https://www.nasa.gov/news-release/nasas-record-setting-opportunity-rover-mission-on-mars-comes-to-end/) and [NTRS 20200000214](https://ntrs.nasa.gov/citations/20200000214). 90 sols, sol 5111, almost 15 years.
 - NASA GISS Mars24, [mean sol](https://www.giss.nasa.gov/tools/mars24/help/notes.html). 24 h 39 min 35.244 s.
-- MER battery workshop 2004, [NTRS 20080015793](https://ntrs.nasa.gov/citations/20080015793). Early-mission depth typically 60–70% through sol 54.
+- Ewell et al., "Battery Control Boards for Li-Ion Batteries on Mars Exploration Rovers", 2004 NASA Aerospace Battery Workshop, [NTRS 20080015793](https://ntrs.nasa.gov/citations/20080015793) (NTRS date 2006). Early mission depth typically 60 to 70% through sol 54.
 
 ## Background
 

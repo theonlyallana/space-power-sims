@@ -607,7 +607,7 @@ parameters:
     value: 0.60
     unit: "1"
     source: "https://ntrs.nasa.gov/citations/20080015793"
-    note: "The 2004 MER battery workshop slides say depth of discharge is typically 60-70% through sol 54. 60% is the lower end of that stated range, not an average invented between the two ends. It is early-mission telemetry, not a measured depth for all 5,111 sols."
+    note: "Ewell et al., Battery Control Boards for Li-Ion Batteries on Mars Exploration Rovers (2004 NASA Aerospace Battery Workshop slides), say depth of discharge is typically 60 to 70% through sol 54. 60% is the lower end of that stated range, not an average invented between the two ends. It is early mission telemetry, not a measured depth for all 5,111 sols."
 
   graphite_full_lithiation_volume_change:
     value: 0.132
@@ -637,7 +637,7 @@ parameters:
     value: 1.0
     unit: 1/sol
     source: ASSUMPTION
-    note: "Swept from 0.5 to 1.5 cycles per sol. The dashed curve uses 1. The 2004 workshop slides show a charge and a discharge against sol number through sol 54, which is the early-mission pattern this 1 is taken from. It is not a counted total over 5,111 sols."
+    note: "Swept from 0.5 to 1.5 cycles per sol. The dashed curve uses 1. The Ewell et al. slides (2004 NASA Aerospace Battery Workshop, NTRS 20080015793) show a charge and a discharge against sol number through sol 54, which is the early mission pattern this 1 is taken from. It is not a counted total over 5,111 sols."
 
   feed_age_years:
     value: 1.0
